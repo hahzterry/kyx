@@ -1,3 +1,16 @@
 numpy==1.26.4
 networkx==3.3
 ortools==9.11.4210
+from flask import Flask
+import os
+
+app = Flask(__name__)
+
+@app.route("/")
+def run_sim():
+    # Put the original simulation logic here, or read the generated routes.json
+    return "Simulation complete. Check routes.json"
+
+if __name__ == "__main__":
+    port = int(os.environ.get("PORT", 8080))
+    app.run(host="0.0.0.0", port=port)
