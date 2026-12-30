@@ -1,0 +1,2 @@
+KYX Legit AI original backend code — copyright 2026 Hassan Terry aka Wizard of Hahz.
+Delivered for the author's own use, modification and commercial deployment; intended private proprietary service. No third-party model ownership is transferred. Each dependency and downloaded model retains its own license. No trademark registration or legal opinion is implied.

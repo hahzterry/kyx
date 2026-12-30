@@ -1,0 +1,2 @@
+# Build verification
+Python compileall succeeded. Six TestClient unit tests passed (invalid API key, missing consent, malformed media, reference storage and no false verification without trained checkpoint, URL connector unavailable, wrong URL host). No GPU model weights, FFmpeg test media, QR dependency, Anthropic credentials, approved media connector, deployed TLS or customer footage were available. Those paths are supplied but not integration-tested.
